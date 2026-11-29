@@ -1,0 +1,5 @@
+alice,$2b$12$9YhkNaXuD..NFxh1M0qZ9.sTcTMm4yH04ZeFOtsn/U6UIvM1FWi4S
+bob,$2b$12$7Di0lyPtH5f7aHUf2TpnDulooV2unpj7bNjuCElB10HKvUVzYhrLu
+data_analyst,$2b$12$VAplYxSFxervYQybooek0eicEEbORjrI/AE2er1XXOGfvQcb0o3ty
+soc_operator,$2b$12$HByLh.kLUMHlGHpUjYVBWOrhgJY.9UdgXgfNKtJ5YXiRLILvPSIRy
+it_staff,$2b$12$WYwwMeYmgZyV1W7wPHxVB.mTHbiGadaQ4cuw6UlXgjg7y5PZFH.uy

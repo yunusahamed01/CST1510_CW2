@@ -1,0 +1,2 @@
+alice,$2b$12$VH7z0NxmBXQMS6yBD1by/eFVSRF1O8ZdDGS1BP/ZdObj/aqvYYFou
+grute,$2b$12$iiwKlAoYeEPHqJKIXO2MNukFEPfRmuvMwbQnwBYP65nITRQonyjGq
