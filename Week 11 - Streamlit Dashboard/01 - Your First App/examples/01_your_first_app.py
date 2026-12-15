@@ -31,8 +31,8 @@ st.write({"repos": 5, "flagged": 2})
 st.write([1, 2, 3])
 
 #slider
-st.slider("Slider", 0, 100,10,5)
-st.write("Choose your value. ")
+value = st.slider("Slider", 0, 100,10,5)
+st.write("Choose your value: ", value)
 
 
 # --- 4. Every st.something() call draws one element, top to bottom -------
@@ -50,6 +50,17 @@ st.write("A dashboard someone can open without running any Python themselves.") 
 st.write("An incident console a non-technical colleague can actually use.")       # Cyber Security
 st.write("A status page anyone on the team can check, not just you.")             # IT
 
+
+
+import streamlit as st
+name = st.text_input("Enter Your name:")
+if "count" not in st.session_state:
+    st.session_state.count = 0
+if st.button("Add number"):
+    st.session_state.count +=1
+
+st.write(" Your name:", name)
+st.write("Counter:", st.session_state.count)
 
 # --- TRY IT ------------------------------------------------------------------
 # 1. Run this file with `streamlit run 01_your_first_app.py` and watch it

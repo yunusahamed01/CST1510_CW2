@@ -61,5 +61,6 @@ for mistake, fix in MISTAKES.items():
 #    you actually import.
 # 2. Write a .streamlit/secrets.toml locally (not committed) for one secret
 #    your project needs.
+AI_API_KEY = "my_fake_api_key_123"
 # 3. Explain, in one sentence, why secrets go in the cloud dashboard, not
 #    in a file inside the repository, once you deploy.

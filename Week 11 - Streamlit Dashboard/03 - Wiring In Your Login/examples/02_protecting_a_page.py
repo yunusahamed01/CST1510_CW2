@@ -7,16 +7,13 @@ Run:  streamlit run 02_protecting_a_page.py
 """
 
 import streamlit as st
+from app_model.session import require_login
+require_login()
 
 if "logged_in" not in st.session_state:
     st.session_state.logged_in = False
 
 
-def require_login():
-    """Stop the rest of the page from running unless logged in."""
-    if not st.session_state.logged_in:
-        st.warning("Please log in to see this page.")
-        st.stop()     # <- everything after this line never runs
 
 
 # --- 1. A fake login toggle, standing in for a real form -----------------

@@ -34,4 +34,44 @@ else:
 
 # --- TRY IT ------------------------------------------------------------------
 # 1. Add a st.bar_chart of the total sales per city (use groupby).
+st.bar_chart(filtered.groupby("city")["sales"].sum())
 # 2. Choose no cities at all and check that the warning appears.
+
+
+st.set_page_config(page_title="My Dashboard")
+
+# Cache data
+@st.cache_data
+def load_data():
+    return pd.DataFrame({
+        "region": ["UK", "India", "UAE", "UK", "India"],
+        "open_issues": [4, 8, 2, 6, 3]
+    })
+
+df = load_data()
+
+st.title("My Dashboard")
+
+# Sidebar
+region = st.sidebar.selectbox(
+    "Choose region",
+    ["All"] + sorted(df["region"].unique())
+)
+
+# Filter data
+if region != "All":
+    filtered = df[df["region"] == region]
+else:
+    filtered = df
+
+# Columns
+left, right = st.columns(2)
+
+left.metric("Total records", len(filtered))
+right.metric("Total open issues", filtered["open_issues"].sum())
+
+# Chart
+st.bar_chart(filtered, x="region", y="open_issues")
+
+# Display data
+st.dataframe(filtered)

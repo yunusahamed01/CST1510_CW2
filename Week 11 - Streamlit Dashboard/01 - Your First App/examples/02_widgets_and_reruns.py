@@ -33,6 +33,8 @@ if "count" not in st.session_state:
 
 if st.button("Add one"):
     st.session_state.count += 1
+if st.button("remove one"):
+    st.session_state.count -= 1
 
 st.write("Total clicks:", st.session_state.count)
 
