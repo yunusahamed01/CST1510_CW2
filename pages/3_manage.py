@@ -13,7 +13,13 @@ from app_model.session import require_login
 st.set_page_config(page_title="Manage", layout="wide")
 require_login()
 
-st.title("Manage the data")
+st.title("Manage Earthquake Data")
+
+st.info(
+    "This page is used to add, edit and delete earthquake records. "
+    "Movies and Student datasets are available for viewing only."
+)
+
 conn = connect_database()
 
 df = get_all_records(conn)
