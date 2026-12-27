@@ -132,7 +132,7 @@ AI_API_KEY = "your-groq-api-key"
 6. Open **Ask AI**, select a dataset, and enter a question about it.
 
 <!-- Add screenshots if available -->
-<img src="docs/screenshot-login.jpg" alt="Login page" width="400">
+<img src="docs/screenshot-login.png" alt="Login page" width="400">
 <img src="docs/screenshot-ai.jpg" alt="Ask AI page" width="400">
 
 ## Project Structure
