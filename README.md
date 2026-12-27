@@ -8,10 +8,10 @@
 [![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
 <!-- Add your demo video link when available -->
-[Demo Video](ADD_YOUR_DEMO_VIDEO_LINK)
+[Demo Video](https://drive.google.com/file/d/1nlzLPPZguVpFjwn4R9FpRTmdXGIatvOE/view?usp=sharing)
 
 <!-- Add a screenshot at this location if you have one -->
-<img src="docs/screenshot-dashboard.jpg" alt="Quake Watch dashboard screenshot" width="800">
+<img src="docs/screenshot-dashboard.png" alt="Quake Watch dashboard screenshot" width="800">
 
 </div>
 
